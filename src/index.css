@@ -329,3 +329,62 @@ body {
     padding: 18px 16px 96px;
   }
 }
+
+/* Audio Player Hero Controls */
+.audio-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+.audio-btn-main {
+  padding: 16px 24px;
+  border-radius: 18px;
+  font-size: 15px;
+}
+
+.audio-btn-slow {
+  padding: 14px 18px;
+  border-radius: 16px;
+  font-size: 13px;
+}
+
+.audio-wave-group {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 20px;
+}
+
+@media (max-width: 600px) {
+  .audio-controls-row {
+    gap: 8px;
+  }
+  .audio-btn-main {
+    padding: 11px 16px;
+    border-radius: 14px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .audio-btn-slow {
+    padding: 10px 14px;
+    border-radius: 14px;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .audio-btn-icon {
+    width: 18px;
+    height: 18px;
+  }
+  .audio-wave-group {
+    height: 16px;
+    gap: 2px;
+  }
+  .wave-bar {
+    width: 3px;
+    height: 16px;
+  }
+}

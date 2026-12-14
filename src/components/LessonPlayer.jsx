@@ -362,18 +362,13 @@ export default function LessonPlayer({
               gap: 14,
             }}
           >
-            <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+            <div className="audio-controls-row">
               <button
                 onClick={() => playTargetAudio(false)}
-                className={`duo-btn duo-btn-blue ${isSpeaking ? 'speaking' : ''}`}
-                style={{
-                  padding: '18px 28px',
-                  borderRadius: 20,
-                  fontSize: 16,
-                }}
+                className={`duo-btn duo-btn-blue audio-btn-main ${isSpeaking ? 'speaking' : ''}`}
               >
-                <Volume2 size={26} />
-                <div style={{ display: 'flex', alignItems: 'center', gap: 3, height: 22 }}>
+                <Volume2 className="audio-btn-icon" size={24} />
+                <div className="audio-wave-group">
                   <span className="wave-bar" />
                   <span className="wave-bar" />
                   <span className="wave-bar" />
@@ -384,12 +379,11 @@ export default function LessonPlayer({
 
               <button
                 onClick={() => playTargetAudio(true)}
-                className="duo-btn duo-btn-outline"
-                style={{ padding: '16px 18px', borderRadius: 18 }}
+                className="duo-btn duo-btn-outline audio-btn-slow"
                 title="Mainkan secara perlahan (Slow)"
               >
-                <Turtle size={24} color="var(--blue)" />
-                <span style={{ fontSize: 13 }}>Perlahan</span>
+                <Turtle className="audio-btn-icon" size={22} color="var(--blue)" />
+                <span>Perlahan</span>
               </button>
             </div>
 
