@@ -183,7 +183,7 @@ export default function App() {
           }}
         >
           <div style={{ fontSize: 14, fontWeight: 800, color: 'var(--text-muted)' }}>
-            مَهَارَةُ الاِسْتِمَاعِ • Kemahiran Mendengar Bahasa Arab
+            Kemahiran Mendengar Bahasa Arab
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
