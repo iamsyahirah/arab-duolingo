@@ -222,7 +222,7 @@ export default function NoteModal({ unit, lesson, voiceURI, onStartPractice, onC
 
                     <div style={{ display: 'flex', gap: 5, flexShrink: 0 }}>
                       <button
-                        onClick={() => playItem(item.ar, false)}
+                        onClick={() => playItem(item.tts || item.ar, false)}
                         className="duo-btn duo-btn-blue"
                         style={{ padding: '7px 10px', borderRadius: 10 }}
                         title="Dengar"
@@ -230,7 +230,7 @@ export default function NoteModal({ unit, lesson, voiceURI, onStartPractice, onC
                         <Volume2 size={15} />
                       </button>
                       <button
-                        onClick={() => playItem(item.ar, true)}
+                        onClick={() => playItem(item.tts || item.ar, true)}
                         className="duo-btn duo-btn-outline"
                         style={{ padding: '7px 9px', borderRadius: 10 }}
                         title="Perlahan"

@@ -174,7 +174,7 @@ export default function GlossaryView({ voiceURI }) {
 
                       <div style={{ display: 'flex', gap: 6, flexShrink: 0 }}>
                         <button
-                          onClick={() => handlePlay(item.ar, false)}
+                          onClick={() => handlePlay(item.tts || item.ar, false)}
                           className="duo-btn duo-btn-blue"
                           style={{ padding: '8px 11px', borderRadius: 12 }}
                           title="Dengar"
@@ -182,7 +182,7 @@ export default function GlossaryView({ voiceURI }) {
                           <Volume2 size={17} />
                         </button>
                         <button
-                          onClick={() => handlePlay(item.ar, true)}
+                          onClick={() => handlePlay(item.tts || item.ar, true)}
                           className="duo-btn duo-btn-outline"
                           style={{ padding: '8px 10px', borderRadius: 12 }}
                           title="Dengar Perlahan"

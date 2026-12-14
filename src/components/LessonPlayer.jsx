@@ -41,7 +41,7 @@ export default function LessonPlayer({
   const playTargetAudio = useCallback(
     (slow = false) => {
       if (!exercise) return;
-      speakArabic(exercise.target.ar, {
+      speakArabic(exercise.target.tts || exercise.target.ar, {
         rate: slow ? 0.58 : 0.92,
         voiceURI,
         onStart: () => setIsSpeaking(true),
@@ -519,7 +519,7 @@ export default function LessonPlayer({
                       playSfx('tap');
                       setSelectedOption(opt);
                       if (exercise.type === 'listen-arabic') {
-                        speakArabic(opt.ar, { rate: 0.95, voiceURI });
+                        speakArabic(opt.tts || opt.ar, { rate: 0.95, voiceURI });
                       }
                     }}
                     className={`option-card ${stateClass}`}

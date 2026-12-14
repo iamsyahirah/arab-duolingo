@@ -47,7 +47,7 @@ export const UNITS = [
         xp: 25,
         items: [
           { ar: 'السَّائِح', rumi: "as-sā'iḥ", ms: 'Pelancong' },
-          { ar: 'المُوَظَّف', rumi: 'al-muwaẓẓaf', ms: 'Pegawai / pekerja' },
+          { ar: 'المُوَظَّف', tts: 'اَلْمُوَظَّفُ', rumi: 'al-muwaẓẓaf', ms: 'Pegawai / pekerja' },
           { ar: 'مُرْشِد سِيَاحِيّ', rumi: 'murshid siyāḥī', ms: 'Pemandu pelancong' },
           { ar: 'النُّزَلَاء', rumi: "an-nuzalā'", ms: 'Tetamu yang menginap' },
           { ar: 'وَكَالَة السِّيَاحَة', rumi: 'wakālat as-siyāḥah', ms: 'Agensi pelancongan' },
